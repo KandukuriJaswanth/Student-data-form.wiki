@@ -1,21 +1,4 @@
-Registration syntax and code
-## Syntax:   
- <form>
-        <h2>Register</h2>
-        <label>Full Name</label>
-<input type="text" name="" placeholder="Full Name" required><br>
- </form>
-<div class="html_form">
-    <form>
-Code:
-        <h2>Register</h2>
-        <label>Full Name</label>
-        <input type="text" name="" placeholder="Full Name" required><br>
-        <input type="email" name="" placeholder="Email ID" required><br>
-        <input type="number" name="" placeholder="Contact Number" required><br>
-        <input type=""
-    </form>
-And 
+ 
 Table code form
 <div class="html_table">
 <h2>Student Data</h2>
